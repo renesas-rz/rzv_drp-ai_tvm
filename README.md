@@ -1,3 +1,16 @@
+# !IMPORTANT!
+**RUHMI v3.0 is now available. Please use v3.0 or later for all new and ongoing development**
+
+**RUHMI v3.0 is the latest generation of Renesas' foundational AI software, with an updated compiler and runtime and a consistent AI development experience across Renesas MCUs and MPUs.**
+
+**[RUHMI MPU DRP-AI3 V3.x](https://github.com/renesas/ruhmi-mpu-drp-ai3)**   
+**New users: start your project with v3.0 or later.**
+**Existing v2.x users: start migrating to v3.0 or later.**
+
+**For any assistance, contact your local Renesas representative or contact [Renesas Technical Support](https://www.renesas.com/support).**
+
+----
+
 # RUHMI (Robust Unified Heterogeneous Model Integration) for RZ/V series is a framework for AI model optimization and deployment, powered by EdgeCortix&reg; MERA.
 
 Renesas [RUHMI](https://www.renesas.com/en/software-tool/ruhmi-framework)[^1] is the name of the AI framework provided by Renesas. RUHMI aims to provide a common AI tool 
